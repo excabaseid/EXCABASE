@@ -1,6 +1,13 @@
 /* Shared responsive navigation. Only the desktop UI preference is persisted. */
 (function () {
     'use strict';
+    const shellScriptUrl = document.currentScript?.src;
+    if (shellScriptUrl && !document.querySelector('[data-excabase-user-guide-loader]')) {
+        const guideScript = document.createElement('script');
+        guideScript.src = new URL('user-guide.js', shellScriptUrl).href;
+        guideScript.dataset.excabaseUserGuideLoader = 'true';
+        document.head.append(guideScript);
+    }
     function init() {
         const body = document.body;
         if (body.dataset.sidebarShellReady) return;

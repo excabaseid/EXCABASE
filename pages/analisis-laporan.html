@@ -882,9 +882,10 @@
                         Perbarui Laporan
                     </button>
 
-                    <button type="button" id="printReportBtn" class="btn-primary">
-                        Cetak / Simpan PDF
+                    <button type="button" id="downloadReportPdfBtn" class="btn-primary">
+                        Unduh Laporan PDF
                     </button>
+                    <span id="reportPdfStatus" role="status" aria-live="polite"></span>
                 </div>
             </div>
 
@@ -1052,6 +1053,12 @@
 <script src="../js/project-navigation.js"></script>
 <script src="../js/sidebar-manager.js"></script>
 <script src="../js/results-ui.js"></script>
+<script src="../js/exceljs.min.js"></script>
+<script src="../js/excel-export.js"></script>
+<script src="../js/jspdf.umd.min.js"></script>
+<script src="../js/jspdf.plugin.autotable.min.js"></script>
+<script src="../js/excabase-report-fonts.js"></script>
+<script src="../js/project-report-pdf.js"></script>
 <script src="../js/sidebar-shell.js"></script>
 </body>
 </html>

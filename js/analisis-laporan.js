@@ -878,12 +878,6 @@ function getEquipmentModel(type) {
         "click", loadReport
     );
 
-    $("printReportBtn")?.addEventListener(
-        "click", function () {
-            window.print();
-        }
-    );
-
     loadReport();
     window.addEventListener("pageshow", function (event) {
         if (event.persisted) loadReport();
